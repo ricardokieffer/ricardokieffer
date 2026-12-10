@@ -37,7 +37,7 @@ Juego de preguntas sobre los 197 países del mundo: capitales, banderas y ubicac
 ## Formación
 
 - Tecnicatura Superior en Desarrollo de Software · ISPC (en curso)
-- Google Cybersecurity · Google / Coursera
+- Google Cybersecurity Professional Certificate · Google (Python, Linux, SQL, SIEM y seguridad de redes)
 - Desarrollo Web · Coderhouse
 - Networking, hardware, ciberseguridad y soporte IT · Cisco Networking Academy
 - Inglés B2 · EF SET
