@@ -32,6 +32,9 @@ Modelo matemático y lógico de un videojuego de supervivencia, con una demo jug
 **[Trivia Mundial](https://github.com/ricardokieffer/trivia-mundial)** · [jugar](https://ricardokieffer.github.io/trivia-mundial/)
 Juego de preguntas sobre los 197 países del mundo: capitales, banderas y ubicación en el mapa, con tres niveles y un modo adaptativo que ajusta la dificultad según las respuestas. HTML, CSS y JavaScript en un solo archivo, sin dependencias.
 
+**[SPS · Sistema Personal de Salud](https://github.com/ricardokieffer/sps-personal)** · [probar](https://ricardokieffer.github.io/sps-personal/)
+App para seguir alimentación, entrenamiento y peso, con más de 120 alimentos argentinos, casi 100 ejercicios y una proyección de la fecha en que llegás a tu meta según tu ritmo real. HTML, CSS y JavaScript, con gráficos propios en SVG.
+
 *Más proyectos en camino.*
 
 ## Formación
